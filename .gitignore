@@ -1,0 +1,44 @@
+# ===== 本地备份（勿提交）=====
+.git.bak/
+
+# ===== 二进制产物 / 第三方依赖（改用 GitHub Releases 附件分发，不进 git）=====
+
+# 通用二进制扩展名
+*.tar
+*.jar
+*.deb
+*.so
+*.dll
+*.weight
+*.rknn
+*.whl
+*.exe
+*.class
+*.pyc
+*.o
+*.a
+
+# 离线依赖仓库（.deb / wheel / Packages）
+rk3588-rk182x-iva-offline-3.0.9-arm64/dependencies/apt-repository/
+rk3588-rk182x-iva-offline-3.0.9-arm64/dependencies/python-wheelhouse/
+rk3588-rk182x-iva-offline-3.0.9-arm64/dependencies/rknn3-wheelhouse/
+rk3588-rk182x-iva-offline-3.0.9-arm64/dependencies/rk182x-runtime/rknn3_transfer_proxy
+
+# 第三方 SDK（大华等）
+rk3588-rk182x-iva-offline-3.0.9-arm64/source/java/kyscene-system/libs/
+
+# AI 模型
+rk3588-rk182x-iva-offline-3.0.9-arm64/payload/rk182x-models/
+
+# 部署产物（jar / 前端打包 / 媒体服务器二进制 / 动态库）
+rk3588-rk182x-iva-offline-3.0.9-arm64/payload/kyscene/platform/
+rk3588-rk182x-iva-offline-3.0.9-arm64/payload/kyscene/web/
+rk3588-rk182x-iva-offline-3.0.9-arm64/payload/kyscene/legacy-web/
+rk3588-rk182x-iva-offline-3.0.9-arm64/payload/kyscene/data/
+rk3588-rk182x-iva-offline-3.0.9-arm64/payload/kyscene/zlmediakit/MediaServer
+rk3588-rk182x-iva-offline-3.0.9-arm64/payload/iva/lib/
+
+# IDE 产物
+*.iml
+.idea/
+.vscode/

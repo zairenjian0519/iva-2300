@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+
+if [ "${SERVICE_RESULT:-success}" = success ]; then
+    exit 0
+fi
+
+unset LD_PRELOAD RKNNRT_REDIRECT
+/usr/bin/systemctl --no-block try-restart "${1:?RK182X unit required}"

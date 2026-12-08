@@ -1,0 +1,1 @@
+SUBSYSTEM=="usb", ATTR{idVendor}=="2207", ATTR{idProduct}=="180b", ACTION=="add", RUN+="/bin/rknn3_usb_startup.sh %k"

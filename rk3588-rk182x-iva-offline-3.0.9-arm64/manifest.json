@@ -1,0 +1,39 @@
+{
+  "name": "rk3588-rk182x-iva-offline",
+  "version": "3.0.9",
+  "architecture": "aarch64",
+  "built_at_utc": "2026-11-20T13:03:49.734692+00:00",
+  "database_tables": 102,
+  "model_roles": [
+    "person_helmet",
+    "smoking_phone",
+    "reflective_clothes",
+    "fire_smoke",
+    "safety_belt",
+    "mask",
+    "vehicle",
+    "bolt",
+    "oil_leak",
+    "uniform",
+    "pipe_oil_leak"
+  ],
+  "rk182x_model_roles": [
+    "person_helmet",
+    "smoking_phone",
+    "reflective_clothes",
+    "fire_smoke",
+    "safety_belt",
+    "mask",
+    "vehicle",
+    "bolt",
+    "oil_leak",
+    "uniform",
+    "pipe_oil_leak"
+  ],
+  "source_checksums": {
+    "kyscene_jar": "99e5eb690f6be345760eb68b741b4be2738500fe2ff451007ee0c52e315386d6",
+    "web_index": "450e1969c8060e78b0394bf9b30bc5adcd50e60840ccfbd719c3bde98f5039e7",
+    "model_image": "5f3e67761f8949e5c08e29301fabd583f9cba5823f7b6e4eb36a3de87bcdca50",
+    "rk182x_sdk_wheel": "1da449c04148dd7cb8f70a54435e2295912a3deee7a0ba53675a648d91b221e9"
+  }
+}
